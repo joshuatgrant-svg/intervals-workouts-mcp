@@ -86,6 +86,10 @@ A free Render service goes to sleep when it's not used, so the first answer can 
 | "Intervals parsed 0 steps" | Ask Claude to read the workout syntax guide and fix the workout |
 | Everything is a day out | Set `TZ_NAME` to your timezone |
 
+## Did it work?
+
+It's free and it stays free. If it saved you some faff, you can [buy me a coffee](https://buymeacoffee.com/joshgrant).
+
 ## Licence
 
 [MIT](LICENSE)
